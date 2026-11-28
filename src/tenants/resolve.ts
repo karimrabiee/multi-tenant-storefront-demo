@@ -3,7 +3,11 @@ import type { Tenant } from "./types";
 
 /** Lowercase, drop a trailing dot and a leading "www." so variants match one entry. */
 export function normalizeHost(hostname: string): string {
-  return hostname.trim().toLowerCase().replace(/\.$/, "").replace(/^www\./, "");
+  return hostname
+    .trim()
+    .toLowerCase()
+    .replace(/\.$/, "")
+    .replace(/^www\./, "");
 }
 
 /**

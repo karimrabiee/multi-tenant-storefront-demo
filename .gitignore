@@ -1,6 +1,10 @@
-node_modules
-dist
-.terraform
+node_modules/
+dist/
+coverage/
+.terraform/
 *.tfstate*
 *.tfvars
 !terraform.tfvars.example
+.env
+.env.*
+!.env.example

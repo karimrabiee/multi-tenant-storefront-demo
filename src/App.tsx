@@ -8,14 +8,13 @@ interface AppProps {
   tenant: Tenant | null;
   hostname: string;
 }
-
 export default function App({ tenant, hostname }: AppProps) {
   if (!tenant) return <UnknownStore hostname={hostname} />;
-
   return (
     <>
+      <div id="top" />
       <Header tenant={tenant} />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Home tenant={tenant} />
       </main>
       <Footer tenant={tenant} hostname={hostname} />

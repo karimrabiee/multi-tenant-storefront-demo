@@ -5,6 +5,9 @@ import { tenants } from "./index";
 describe("normalizeHost", () => {
   it("lowercases, trims, and strips www and trailing dot", () => {
     expect(normalizeHost("  WWW.Voltrek.Example. ")).toBe("voltrek.example");
+    expect(normalizeHost(new URL("http://hayat.localhost:5173").hostname)).toBe("hayat.localhost");
+    expect(resolveTenant("hayat-roasters-demo.pages.dev")?.id).toBe("hayat");
+    expect(resolveTenant("voltrek-gear-demo.pages.dev")?.id).toBe("voltrek");
   });
 });
 
