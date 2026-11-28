@@ -1,9 +1,8 @@
 import type { Tenant } from "../tenants/types";
 interface FooterProps {
   tenant: Tenant;
-  hostname: string;
 }
-export function Footer({ tenant, hostname }: FooterProps) {
+export function Footer({ tenant }: FooterProps) {
   return (
     <footer className="site-footer" id="contact">
       <div className="container footer-row">
@@ -18,9 +17,6 @@ export function Footer({ tenant, hostname }: FooterProps) {
           <span>QUESTIONS? GET IN TOUCH</span>
           <a href={`mailto:${tenant.contactEmail}`}>{tenant.contactEmail}</a>
         </div>
-        <p className="served-by">
-          Demo tenant <code>{tenant.id}</code> · served on {hostname}
-        </p>
       </div>
       <div className="container legal">
         <span>

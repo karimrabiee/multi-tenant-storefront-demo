@@ -164,7 +164,7 @@ export function Home({ tenant }: { tenant: Tenant }) {
             loop
             muted
             playsInline
-            preload="auto"
+            preload="none"
             poster="/media/storefront-brand-film-poster.jpg"
             aria-label="A short film connecting coffee roasting with the daily bicycle commute"
           >

@@ -537,14 +537,6 @@ video:focus-visible {
 .site-footer a {
   color: #fff;
 }
-.served-by {
-  margin: 0;
-  color: #e0e8e1;
-  font-size: 0.72rem;
-}
-.served-by code {
-  color: #fff;
-}
 .legal {
   display: flex;
   justify-content: space-between;

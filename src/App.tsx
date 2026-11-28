@@ -17,7 +17,7 @@ export default function App({ tenant, hostname }: AppProps) {
       <main id="main-content" tabIndex={-1}>
         <Home tenant={tenant} />
       </main>
-      <Footer tenant={tenant} hostname={hostname} />
+      <Footer tenant={tenant} />
     </>
   );
 }
