@@ -4,7 +4,7 @@ export const hayat: Tenant = {
   id: "hayat",
   name: "Hayat Roasters",
   tagline: "Specialty coffee, roasted to order",
-  domains: ["hayat.localhost", "hayatroasters.example"],
+  domains: ["hayat.localhost", "hayatroasters.example", "hayat-roasters-demo.netlify.app"],
   logo: "/tenants/hayat/logo.svg",
   locale: "en-EG",
   currency: "EGP",
