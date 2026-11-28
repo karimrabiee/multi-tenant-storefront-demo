@@ -7,7 +7,9 @@ export function UnknownStore({ hostname }: { hostname: string }) {
         The hostname <code>{hostname}</code> does not match a configured storefront. Add the exact
         domain to a tenant configuration to enable this store.
       </p>
-      <p>For implementation details, see <code>docs/add-a-domain.md</code>.</p>
+      <p>
+        For implementation details, see <code>docs/add-a-domain.md</code>.
+      </p>
     </main>
   );
 }

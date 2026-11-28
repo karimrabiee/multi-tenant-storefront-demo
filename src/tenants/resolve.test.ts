@@ -17,6 +17,13 @@ describe("resolveTenant", () => {
     expect(resolveTenant("voltrek.example")?.id).toBe("voltrek");
   });
 
+  it("serves the primary demo store on local and Manus development preview hosts", () => {
+    expect(resolveTenant("127.0.0.1")?.id).toBe("hayat");
+    expect(resolveTenant("8328-i0fsspfp3mf8khdyr6lx3-97e9a730.sg1.manus.computer")?.id).toBe(
+      "hayat",
+    );
+  });
+
   it("treats www and case variants as the same host", () => {
     expect(resolveTenant("WWW.HayatRoasters.example")?.id).toBe("hayat");
   });

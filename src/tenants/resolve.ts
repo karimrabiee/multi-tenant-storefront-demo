@@ -20,6 +20,14 @@ export function resolveTenant(
   registry: readonly Tenant[] = tenants,
 ): Tenant | null {
   const host = normalizeHost(hostname);
+  // Manus's temporary preview host is not a tenant domain. In development only,
+  // render the primary demo storefront there; production remains exact-match only.
+  if (
+    import.meta.env.DEV &&
+    (host.endsWith(".manus.computer") || host === "127.0.0.1" || host === "localhost")
+  ) {
+    return registry.find((tenant) => tenant.id === "hayat") ?? null;
+  }
   return registry.find((t) => t.domains.includes(host)) ?? null;
 }
 

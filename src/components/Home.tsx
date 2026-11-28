@@ -160,10 +160,12 @@ export function Home({ tenant }: { tenant: Tenant }) {
           <video
             className="brand-film"
             controls
+            autoPlay
+            loop
             muted
             playsInline
-            preload="none"
-            poster="/tenants/hayat/logo.svg"
+            preload="auto"
+            poster="/media/storefront-brand-film-poster.jpg"
             aria-label="A short film connecting coffee roasting with the daily bicycle commute"
           >
             <source src="/media/storefront-brand-film.mp4" type="video/mp4" />
