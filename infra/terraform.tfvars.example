@@ -1,0 +1,15 @@
+region            = "eu-central-1"
+vpc_id            = "vpc-0123456789abcdef0"
+public_subnet_ids = ["subnet-0aaa0000000000001", "subnet-0bbb0000000000002"]
+certificate_arn   = "arn:aws:acm:eu-central-1:111122223333:certificate/00000000-0000-0000-0000-000000000000"
+
+tenants = {
+  hayat = {
+    priority = 10
+    domains  = ["hayatroasters.example", "www.hayatroasters.example"]
+  }
+  voltrek = {
+    priority = 20
+    domains  = ["voltrek.example", "www.voltrek.example"]
+  }
+}
