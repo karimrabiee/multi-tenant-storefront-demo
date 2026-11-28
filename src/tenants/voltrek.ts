@@ -4,7 +4,7 @@ export const voltrek: Tenant = {
   id: "voltrek",
   name: "Voltrek",
   tagline: "Commuter gear for e-bikes",
-  domains: ["voltrek.localhost", "voltrek.example", "voltrek-gear-demo.netlify.app"],
+  domains: ["hayat.localhost", "hayatroasters.example", "hayat-roasters-demo1.netlify.app"],
   logo: "/tenants/voltrek/logo.svg",
   locale: "en-US",
   currency: "USD",
